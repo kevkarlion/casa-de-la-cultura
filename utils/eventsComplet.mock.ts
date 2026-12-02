@@ -2547,6 +2547,48 @@ export const eventosCompletMock: Event[] = [
     tags: ["Teatro", "Escénicas"],
     ticketeraUrl: "https://survivo.com.ar/evento/villa-california-1/",
   },
+  {
+    id: 396,
+    image: "/agenda/diciembre/obturia.webp",
+    date: "2026-12-01",
+    startDate: "2026-12-01",
+    endDate: "2026-12-01",
+    time: "19:30",
+    title: "Obturia – La nostalgia como cine",
+    description:
+      "Jornada de proyección y conversatorio de los cortometrajes Tuor, Onírico, Infinito y Punto Rojo, y Madeja. Un encuentro en el que la memoria, los recuerdos, las emociones y las huellas del pasado funcionan como ejes de lectura y encuentro entre las obras y sus espectadores. | Entradas en boletería",
+    slug: "obturia-la-nostalgia-como-cine",
+    category: "eventos",
+    tags: ["Cine", "Proyección", "Conversatorio"],
+  },
+  {
+    id: 397,
+    image: "/agenda/diciembre/mexicana.webp",
+    date: "2026-12-02",
+    startDate: "2026-12-02",
+    endDate: "2026-12-02",
+    time: "21:00",
+    title: "Sabor a la mexicana",
+    description:
+      "Cortá la semana con Alma Mía, el bar ubicado en nuestro hall superior, con una noche de comida mexicana libre: tacos, burritos, chimichangas y más, acompañado de música en vivo. | Reservas al 2994667883",
+    slug: "sabor-a-la-mexicana-2-diciembre",
+    category: "eventos",
+    tags: ["Gastronomía", "Noche Temática", "Música"],
+  },
+  {
+    id: 398,
+    image: "/agenda/diciembre/taller-folclore.webp",
+    date: "2026-12-03",
+    startDate: "2026-12-03",
+    endDate: "2026-12-03",
+    time: "21:00",
+    title: "Taller de folclore CDC & amigos",
+    description:
+      "Muestra de danza folclórica del taller a cargo de Sonia Martínez, en donde las coreografías y figuras involucradas nos unen a través del arte. Con la participación de integrantes del elenco folclórico rionegrino y agrupaciones y artistas invitados como Danzas de la Tierra, El Mangrullo y Allende Folk. | Entradas en puerta",
+    slug: "taller-de-folclore-cdc-y-amigos",
+    category: "eventos",
+    tags: ["Danza", "Folklore", "Taller"],
+  },
 ];
 
 export function getEventoBySlug(slug: string) {
