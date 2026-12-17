@@ -627,7 +627,7 @@ Una producción que, además de acercar teatro a nuestra comunidad, genera traba
       { src: "/novedades/nov-octubre/r03(1).webp", alt: "Función de Villa California" },
     ],
     slug: "villa-california-ya-esta-en-cdc",
-    featured: true,
+    featured: false,
     tags: ["teatro", "cervantes", "producción federal"],
   },
   {
@@ -649,8 +649,96 @@ Compartimos una visita guiada por distintos espacios de nuestra institución, ac
       { src: "/novedades/nov-octubre/r04(1).webp", alt: "Estudiantes en CDC" },
     ],
     slug: "visitas-guiadas-escuela-agraria",
-    featured: true,
+    featured: false,
     tags: ["educación", "visitas", "comunidad"],
+  },
+  {
+    id: 30,
+    title: "¡La fachada de CDC ya está renovada!",
+    date: "2026-12-17",
+    summary:
+      "Terminamos los trabajos de puesta en valor de nuestro frente, una tarea colectiva que incluyó la pintura de los tres pisos, la reparación de la plataforma y el recambio de luminarias.",
+    excerpt: `
+Terminamos los trabajos de puesta en valor de nuestro frente, una tarea colectiva que incluyó la pintura de los tres pisos, la reparación de la plataforma y el recambio de luminarias.
+
+Detrás de este resultado hay muchas manos, tiempo, compromiso y ganas de seguir construyendo este espacio que tanto queremos.
+
+Queremos agradecer especialmente a cada persona que puso el cuerpo para hacerlo posible; a nuestro coordinador Sergio Mondaca y a todo su equipo, por el trabajo y el compromiso; a nuestra tallerista y artista Steff Barrera, por su trabajo impecable; a Dual Time, por aportar las luminarias; y a todas las personas que donaron los más de 80 litros de pintura que hicieron falta para esta obra.
+
+Cada aporte cuenta. Cada mano suma. Las personas que se comprometen, colaboran y hacen propio este espacio son indispensables para que CDC siga creciendo.
+
+CDC se construye colectivamente. Gracias por ser parte.
+    `,
+    image: "/novedades/novedades-diciembre/fachada-4.webp",
+    images: [
+      {
+        src: "/novedades/novedades-diciembre/fachada-1.webp",
+        alt: "Detalle de la fachada renovada de Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/fachada-2.webp",
+        alt: "Luminarias nuevas en el frente de Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/fachada-3.webp",
+        alt: "Entrada de Casa de la Cultura con la fachada renovada",
+      },
+      {
+        src: "/novedades/novedades-diciembre/fachada-4.webp",
+        alt: "Fachada renovada de Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/fachada-5.webp",
+        alt: "Fachada de Casa de la Cultura luego de los trabajos",
+      },
+      {
+        src: "/novedades/novedades-diciembre/fachada-6.webp",
+        alt: "Vista general de la fachada renovada de Casa de la Cultura",
+      },
+    ],
+    slug: "fachada-cdc-renovada",
+    featured: true,
+    tags: ["obras", "fachada", "comunidad", "institucional"],
+  },
+  {
+    id: 31,
+    title: "Recibimos una visita muy especial",
+    date: "2026-12-17",
+    summary:
+      "El gobernador de Río Negro Alberto Weretilneck se acercó a recorrer y conocer el funcionamiento de nuestra institución, un espacio que desde hace más de 50 años alberga, impulsa y acompaña el arte y la cultura en el alto valle.",
+    excerpt: `
+El gobernador de Río Negro Alberto Weretilneck se acercó a recorrer y conocer el funcionamiento de nuestra institución, un espacio que desde hace más de 50 años alberga, impulsa y acompaña el arte y la cultura en el alto valle.
+
+La visita de representantes de la provincia permite visibilizar el trabajo que realizan los espacios culturales independientes y autogestivos. Desde nuestro lugar, sostenemos una tarea que genera cultura, oportunidades de trabajo y espacios de encuentro para toda la comunidad.
+
+Agradecemos especialmente al gobernador por hacerse un lugar en su comprometida agenda para visitarnos, recorrer la Casa y conocer de cerca nuestro trabajo. Valoramos mucho este gesto y el tiempo compartido.
+
+Cada visita y cada intercambio nos impulsan a seguir creando y construyendo cultura colectivamente.
+
+¡Bienvenidxs siempre a la Casa de la Cultura!
+    `,
+    image: "/novedades/novedades-diciembre/alberto-4.webp",
+    images: [
+      {
+        src: "/novedades/novedades-diciembre/alberto-1.webp",
+        alt: "El gobernador Alberto Weretilneck conversando con el equipo de Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/alberto-2.webp",
+        alt: "Visita de representantes de la provincia a Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/alberto-3.webp",
+        alt: "El gobernador Alberto Weretilneck recorriendo la galería de Casa de la Cultura",
+      },
+      {
+        src: "/novedades/novedades-diciembre/alberto-4.webp",
+        alt: "El gobernador Alberto Weretilneck junto al equipo de Casa de la Cultura",
+      },
+    ],
+    slug: "visita-gobernador-alberto-weretilneck",
+    featured: true,
+    tags: ["institucional", "visita", "provincia", "comunidad"],
   },
 ];
 

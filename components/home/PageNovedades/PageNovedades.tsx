@@ -132,8 +132,11 @@ const NormalCard = React.memo(function NormalCard({
 })
 
 export default function PageNovedades({ novedades }: PageNovedadesProps) {
-  const destacadas = novedades.filter(n => n.featured)
-  const normales = novedades.filter(n => !n.featured)
+  const novedadesOrdenadas = [...novedades].sort(
+    (a, b) => b.date.localeCompare(a.date) || b.id - a.id
+  )
+  const destacadas = novedadesOrdenadas.slice(0, 2)
+  const normales = novedadesOrdenadas.slice(2)
 
   return (
     <main className="bg-white text-black min-h-screen py-12 overflow-x-hidden">
